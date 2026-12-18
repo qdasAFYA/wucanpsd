@@ -1,0 +1,17 @@
+{
+  "name": "wucanpsd",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Codex Skill and scripts for rebuilding flat design images into layered PSD files.",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "write-psd": "node scripts/write_layered_psd.js",
+    "test": "python3 -B scripts/studio/test_local.py"
+  },
+  "dependencies": {
+    "ag-psd": "^28.1.0",
+    "pngjs": "^7.0.0"
+  },
+  "repository": "github:qdasAFYA/wucanpsd"
+}

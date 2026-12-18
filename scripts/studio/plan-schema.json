@@ -1,0 +1,141 @@
+{
+  "type": "object",
+  "properties": {
+    "background": {
+      "type": "object",
+      "properties": {
+        "top": {
+          "type": "string"
+        },
+        "bottom": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "top",
+        "bottom"
+      ],
+      "additionalProperties": false
+    },
+    "layers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "kind": {
+            "type": "string",
+            "enum": [
+              "text",
+              "ellipse",
+              "rectangle",
+              "line",
+              "bitmap"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "font": {
+            "type": "string",
+            "enum": [
+              "sans",
+              "serif",
+              "kaiti",
+              "bold",
+              "script",
+              "hand",
+              "calligraphy",
+              "italic"
+            ]
+          },
+          "box": {
+            "type": "array",
+            "items": {
+              "type": "integer"
+            }
+          },
+          "color": {
+            "type": "string"
+          },
+          "outline": {
+            "type": "string"
+          },
+          "stroke": {
+            "type": "integer"
+          },
+          "polygon": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "integer"
+              }
+            }
+          },
+          "group": {
+            "type": "string"
+          },
+          "alignment": {
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "role": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "photo",
+              "subject",
+              "protected",
+              "lineart",
+              "illustration",
+              "title",
+              "body",
+              "cell"
+            ]
+          }
+        },
+        "required": [
+          "kind",
+          "name",
+          "text",
+          "font",
+          "box",
+          "color",
+          "outline",
+          "stroke",
+          "polygon",
+          "group",
+          "alignment",
+          "role"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "profile": {
+      "type": "string",
+      "enum": [
+        "sign",
+        "poster",
+        "product",
+        "architecture",
+        "card",
+        "print",
+        "package",
+        "wedding"
+      ]
+    }
+  },
+  "required": [
+    "background",
+    "layers",
+    "profile"
+  ],
+  "additionalProperties": false
+}

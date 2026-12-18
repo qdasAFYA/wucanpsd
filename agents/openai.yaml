@@ -1,0 +1,4 @@
+interface:
+  display_name: "wucanpsd"
+  short_description: "Rebuild flat designs into layered PSD files"
+  default_prompt: "Use $wucanpsd to turn this design image into a layered PSD with preview PNGs."
